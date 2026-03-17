@@ -26,19 +26,6 @@ export default function ResearchPage() {
           backgroundPosition: 'center',
         }} />
         <div style={{ position: 'relative', zIndex: 1, maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
-          <span style={{
-            display: 'inline-block',
-            padding: '4px 14px',
-            backgroundColor: 'rgba(11,86,217,0.25)',
-            border: '1px solid rgba(11,86,217,0.4)',
-            borderRadius: '100px',
-            fontSize: '12px',
-            fontWeight: '600',
-            letterSpacing: '1px',
-            textTransform: 'uppercase',
-            color: '#7aabff',
-            marginBottom: '20px',
-          }}>Bonus Chapter 16</span>
           <h1 style={{
             fontSize: 'clamp(32px, 5vw, 56px)',
             fontWeight: '800',
@@ -352,7 +339,7 @@ export default function ResearchPage() {
             }}>
               Neurovasa Supplement →
             </a>
-            <a href="https://brainflow.com" target="_blank" rel="noopener noreferrer" style={{
+            <a href="https://brainflowbook.com" target="_blank" rel="noopener noreferrer" style={{
               display: 'inline-flex', alignItems: 'center', padding: '14px 28px',
               backgroundColor: 'transparent', border: '1px solid rgba(255,255,255,0.3)', borderRadius: '100px', color: '#fff', fontSize: '15px', fontWeight: '600',
             }}>

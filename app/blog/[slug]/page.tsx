@@ -163,7 +163,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             gap: '16px',
           }}>
             <Link href="/blog" style={{ fontSize: '14px', fontWeight: '600', color: '#0B56D9' }}>← Back to all articles</Link>
-            <a href="https://brainflow.com" target="_blank" rel="noopener noreferrer" style={{
+            <a href="https://brainflowbook.com" target="_blank" rel="noopener noreferrer" style={{
               padding: '12px 24px', backgroundColor: '#0B56D9', borderRadius: '100px',
               color: '#fff', fontSize: '14px', fontWeight: '600',
             }}>

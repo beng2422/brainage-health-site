@@ -83,7 +83,7 @@ export default function AboutPage() {
                 icon: '📖',
                 title: 'The BrainFlow Book',
                 desc: 'An evidence-based guide to brain blood flow and cognitive vitality. Written for both clinicians and curious individuals who want to understand the neurovascular foundations of brain health.',
-                link: 'https://brainflow.com',
+                link: 'https://brainflowbook.com',
                 linkLabel: 'Get the book →',
                 external: true,
               },

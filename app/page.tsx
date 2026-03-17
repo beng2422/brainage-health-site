@@ -42,7 +42,7 @@ const services = [
     title: 'BRAINFLOW BOOK',
     desc: 'An evidence-based guide to understanding and improving brain blood flow for lifelong cognitive vitality.',
     img: '/images/brainflow-book.jpg',
-    href: 'https://brainflow.com',
+    href: 'https://brainflowbook.com',
     internal: false,
   },
   {

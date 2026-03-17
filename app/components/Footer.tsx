@@ -58,7 +58,7 @@ export default function Footer() {
             <h4 style={{ fontSize: '13px', fontWeight: '600', letterSpacing: '1px', textTransform: 'uppercase', color: '#8D8D8D', marginBottom: '16px' }}>Resources</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
               <a href="https://neurovasa.com" target="_blank" rel="noopener noreferrer" style={{ color: '#e0dfdf', fontSize: '14px' }}>Neurovasa Supplement</a>
-              <a href="https://brainflow.com" target="_blank" rel="noopener noreferrer" style={{ color: '#e0dfdf', fontSize: '14px' }}>BrainFlow Book</a>
+              <a href="https://brainflowbook.com" target="_blank" rel="noopener noreferrer" style={{ color: '#e0dfdf', fontSize: '14px' }}>BrainFlow Book</a>
               <Link href="/research" style={{ color: '#e0dfdf', fontSize: '14px' }}>Vascular Research</Link>
             </div>
           </div>

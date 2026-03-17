@@ -132,11 +132,15 @@ export default function ContactPage() {
               }}>
                 <p style={{ fontSize: '13px', fontWeight: '600', letterSpacing: '1px', textTransform: 'uppercase', color: '#8D8D8D', marginBottom: '16px' }}>RESOURCES</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                  <a href="mailto:info@losangelesbrain.com"
+                    style={{ fontSize: '15px', color: '#0B56D9', fontWeight: '500', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    ✉️ info@losangelesbrain.com →
+                  </a>
                   <a href="https://neurovasa.com" target="_blank" rel="noopener noreferrer"
                     style={{ fontSize: '15px', color: '#0B56D9', fontWeight: '500', display: 'flex', alignItems: 'center', gap: '8px' }}>
                     💊 Neurovasa Supplement →
                   </a>
-                  <a href="https://brainflow.com" target="_blank" rel="noopener noreferrer"
+                  <a href="https://brainflowbook.com" target="_blank" rel="noopener noreferrer"
                     style={{ fontSize: '15px', color: '#0B56D9', fontWeight: '500', display: 'flex', alignItems: 'center', gap: '8px' }}>
                     📖 BrainFlow Book →
                   </a>

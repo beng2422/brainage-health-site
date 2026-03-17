@@ -7,7 +7,7 @@ import { usePathname } from 'next/navigation';
 const navLinks = [
   { label: 'BrainAge', href: '/brainage' },
   { label: 'Research', href: '/research' },
-  { label: 'LA Brain Science', href: 'https://labrainscience.com', external: true },
+  { label: 'LA Brain Science', href: 'https://losangelesbrain.com', external: true },
   { label: 'About', href: '/about' },
   { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/contact' },

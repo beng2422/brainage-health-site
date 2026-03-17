@@ -190,7 +190,7 @@ export default function BrainAgePage() {
           </div>
 
           <div style={{ textAlign: 'center' }}>
-            <a href="https://brainflow.com" target="_blank" rel="noopener noreferrer" style={{
+            <a href="https://brainflowbook.com" target="_blank" rel="noopener noreferrer" style={{
               display: 'inline-flex', alignItems: 'center', padding: '14px 28px',
               backgroundColor: '#0B56D9', borderRadius: '100px', color: '#fff', fontSize: '15px', fontWeight: '600',
             }}>
