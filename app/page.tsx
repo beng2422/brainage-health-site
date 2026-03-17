@@ -96,6 +96,7 @@ export default function HomePage() {
         position: 'relative',
         height: '100vh',
         minHeight: '600px',
+        marginTop: '-88px',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
